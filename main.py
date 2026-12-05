@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """The Router's Alibi — a make.fun entry.
 
-The router gives its excuse for hanging up on a final interview: it was
-following its wellness app's advice. This script drops that excuse as a
-single line of text into an output folder and echoes it to the terminal.
+This is the WiFi router's excuse for dropping the connection during a final
+interview: its wellness app told it to get up and stretch. The program writes
+that one-line excuse to entry.txt in the output folder, then prints the same
+line to the terminal.
 """
 
 import os

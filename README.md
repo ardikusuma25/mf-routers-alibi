@@ -1,6 +1,6 @@
 # The Router's Alibi
 
-A tiny entry for make.fun: the WiFi router finally explains why it dropped the connection at the one moment that mattered most. It claims it wasn't a fault at all — its wellness app told it to stand up and stretch.
+A tiny make.fun entry: in one sentence, the WiFi router comes clean about dropping the connection at the worst possible moment — not a fault, just its wellness app telling it to stand up and stretch.
 
 > I rebooted during your final interview because my wellness app said stand up and stretch — I take my health seriously, even mid-sentence.
 
