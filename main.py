@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """The Router's Alibi — a make.fun entry.
 
-This is the WiFi router's excuse for dropping the connection during a final
-interview: its wellness app told it to get up and stretch. The program writes
-that one-line excuse to entry.txt in the output folder, then prints the same
-line to the terminal.
+This is the WiFi router's excuse for dropping the connection the moment its
+owner asked "can everyone hear me?": it took the question as a test and
+answered honestly. The program writes that one-line excuse to entry.txt in
+the output folder, then prints the same line to the terminal.
 """
 
 import os
 
 LINE = (
-    "I rebooted during your final interview because my wellness app said "
-    "stand up and stretch — I take my health seriously, even mid-sentence."
+    "In my defense, I dropped the call the second you asked, 'Can everyone "
+    "hear me?' — I took it as a test and answered honestly: no."
 )
 OUTPUT_FILE = "entry.txt"
 DEFAULT_OUTPUT_DIR = "/output"
