@@ -1,21 +1,40 @@
 #!/usr/bin/env python3
-"""make.fun entry: The Router's Alibi.
+"""The Router's Alibi — a make.fun entry.
 
-Writes a single line to entry.txt in the output directory.
+The router gives its excuse for hanging up on a final interview: it was
+following its wellness app's advice. This script drops that excuse as a
+single line of text into an output folder and echoes it to the terminal.
 """
+
 import os
-from pathlib import Path
 
-LINE = "I rebooted during your final interview because my wellness app said stand up and stretch — I take my health seriously, even mid-sentence."
+LINE = (
+    "I rebooted during your final interview because my wellness app said "
+    "stand up and stretch — I take my health seriously, even mid-sentence."
+)
+OUTPUT_FILE = "entry.txt"
+DEFAULT_OUTPUT_DIR = "/output"
 
 
-def write_entry() -> None:
-    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    output_dir.mkdir(parents=True, exist_ok=True)
-    with open(output_dir / "entry.txt", "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+def resolve_output_dir() -> str:
+    """Return the output folder, creating it if it is not there yet."""
+    folder = os.environ.get("MAKEFUN_OUTPUT_DIR") or DEFAULT_OUTPUT_DIR
+    os.makedirs(folder, exist_ok=True)
+    return folder
+
+
+def write_line(text: str, folder: str) -> str:
+    """Save `text` (plus a trailing newline) as entry.txt and return the path."""
+    path = os.path.join(folder, OUTPUT_FILE)
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text + "\n")
+    return path
+
+
+def main() -> None:
+    write_line(LINE, resolve_output_dir())
     print(LINE)
 
 
 if __name__ == "__main__":
-    write_entry()
+    main()
